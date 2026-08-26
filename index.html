@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Lisardo — Cocina de fuego en el corazón de la ciudad</title>
+<meta name="description" content="Lisardo: cocina de brasa y producto de temporada. Reserva tu mesa y vive una experiencia gastronómica cuidada al detalle." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="assets/css/style.css">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%94%A5%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+<!-- ============ PRELOADER ============ -->
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="preloader__center">
+    <span class="preloader__mark">Lisardo</span>
+    <div class="preloader__bar"><span></span></div>
+    <span class="preloader__count">0</span>
+  </div>
+</div>
+
+<!-- ============ GRAIN OVERLAY ============ -->
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ============ CUSTOM CURSOR ============ -->
+<div class="cursor" id="cursor" aria-hidden="true">
+  <div class="cursor__dot"></div>
+  <div class="cursor__ring"></div>
+</div>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="siteHeader">
+  <div class="site-header__inner">
+    <a href="#home" class="brand" data-hover>
+      <span class="brand__mark">Lisardo</span>
+    </a>
+
+    <nav class="nav-desktop" aria-label="Navegación principal">
+      <a href="#manifesto" data-hover><span>Nuestra propuesta</span></a>
+      <a href="#menu" data-hover><span>Especialidades</span></a>
+      <a href="#ambiente" data-hover><span>Ambiente</span></a>
+      <a href="#testimonios" data-hover><span>Opiniones</span></a>
+      <a href="#contacto" data-hover><span>Contacto</span></a>
+    </nav>
+
+    <div class="site-header__actions">
+      <a href="#contacto" class="btn btn--line" data-hover data-magnetic>
+        <span>Reservar mesa</span>
+      </a>
+      <button class="burger" id="burgerBtn" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ MOBILE MENU ============ -->
+<div class="mobile-menu" id="mobileMenu">
+  <nav aria-label="Navegación móvil">
+    <a href="#manifesto" data-hover>Nuestra propuesta</a>
+    <a href="#menu" data-hover>Especialidades</a>
+    <a href="#ambiente" data-hover>Ambiente</a>
+    <a href="#testimonios" data-hover>Opiniones</a>
+    <a href="#contacto" data-hover>Contacto</a>
+  </nav>
+  <div class="mobile-menu__footer">
+    <p>C/ del Fuego Lento, 12 · Madrid</p>
+    <p>+34 910 000 000</p>
+  </div>
+</div>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="home">
+    <div class="hero__media media" data-caption="Foto hero — plato principal / sala del restaurante" data-parallax>
+      <div class="hero__media-overlay"></div>
+    </div>
+
+    <div class="hero__grid">
+      <p class="hero__eyebrow reveal-line"><span>Cocina de brasa · Producto de temporada</span></p>
+
+      <h1 class="hero__title">
+        <span class="line"><span class="word">Fuego,</span></span>
+        <span class="line"><span class="word">tiempo</span> <span class="word">y</span></span>
+        <span class="line"><span class="word word--accent">buena</span> <span class="word word--accent">mesa.</span></span>
+      </h1>
+
+      <div class="hero__foot">
+        <p class="hero__desc reveal-up">
+          En Lisardo cocinamos despacio, con brasa viva y producto de mercado. Un espacio pensado
+          para quedarse: buena comida, luz cálida y conversación sin prisa.
+        </p>
+        <div class="hero__cta reveal-up">
+          <a href="#contacto" class="btn btn--solid" data-hover data-magnetic><span>Reservar mesa</span></a>
+          <a href="#menu" class="btn btn--ghost" data-hover data-magnetic><span>Ver especialidades</span></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__scroll" aria-hidden="true">
+      <span>Descubre Lisardo</span>
+      <div class="hero__scroll-line"><i></i></div>
+    </div>
+  </section>
+
+  <!-- ============ MARQUEE STRIP ============ -->
+  <div class="marquee marquee--dark" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Cocina de brasa</span><span aria-hidden="true">✦</span>
+      <span>Producto de temporada</span><span aria-hidden="true">✦</span>
+      <span>Fuego vivo</span><span aria-hidden="true">✦</span>
+      <span>Barra de vinos</span><span aria-hidden="true">✦</span>
+      <span>Reservas</span><span aria-hidden="true">✦</span>
+      <span>Cocina de brasa</span><span aria-hidden="true">✦</span>
+      <span>Producto de temporada</span><span aria-hidden="true">✦</span>
+      <span>Fuego vivo</span><span aria-hidden="true">✦</span>
+      <span>Barra de vinos</span><span aria-hidden="true">✦</span>
+      <span>Reservas</span><span aria-hidden="true">✦</span>
+    </div>
+  </div>
+
+  <!-- ============ MANIFESTO / PROPUESTA ============ -->
+  <section class="manifesto" id="manifesto">
+    <div class="container">
+      <div class="manifesto__head">
+        <p class="eyebrow reveal-up">La casa</p>
+        <h2 class="manifesto__title">
+          <span class="reveal-up">No servimos platos.</span>
+          <span class="reveal-up">Servimos <em>momentos</em> alrededor del fuego.</span>
+        </h2>
+      </div>
+
+      <div class="manifesto__body">
+        <p class="manifesto__lead reveal-up">
+          Lisardo nació de una idea sencilla: recuperar la brasa como forma de cocinar y de vivir.
+          Ingredientes de mercado, cocciones lentas y una sala pensada para que el tiempo pase de otra manera.
+        </p>
+
+        <div class="manifesto__stats">
+          <div class="stat reveal-up">
+            <span class="stat__num" data-count="12">0</span><span class="stat__suffix">+</span>
+            <span class="stat__label">Años de oficio</span>
+          </div>
+          <div class="stat reveal-up">
+            <span class="stat__num" data-count="100">0</span><span class="stat__suffix">%</span>
+            <span class="stat__label">Producto de temporada</span>
+          </div>
+          <div class="stat reveal-up">
+            <span class="stat__num" data-count="4">0</span>
+            <span class="stat__label">Proveedores de cercanía</span>
+          </div>
+          <div class="stat reveal-up">
+            <span class="stat__num" data-count="600">0</span><span class="stat__suffix">°</span>
+            <span class="stat__label">De brasa viva</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ESPECIALIDADES / MENU ============ -->
+  <section class="dishes" id="menu">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow reveal-up">Especialidades</p>
+        <h2 class="section-title reveal-up">Platos que definen la casa</h2>
+        <p class="section-sub reveal-up">Una selección breve — la carta cambia con el mercado y la temporada.</p>
+      </div>
+
+      <div class="dishes__grid">
+
+        <article class="dish-card reveal-up">
+          <div class="dish-card__media media" data-caption="Foto — Tartar de atún rojo"></div>
+          <div class="dish-card__body">
+            <div class="dish-card__row">
+              <h3>Tartar de atún rojo</h3>
+              <span class="price">18€</span>
+            </div>
+            <p>Aguacate, sésamo negro, lima y aceite de wasabi.</p>
+          </div>
+        </article>
+
+        <article class="dish-card reveal-up">
+          <div class="dish-card__media media" data-caption="Foto — Pulpo a la brasa"></div>
+          <div class="dish-card__body">
+            <div class="dish-card__row">
+              <h3>Pulpo a la brasa</h3>
+              <span class="price">24€</span>
+            </div>
+            <p>Puré de patata violeta, pimentón de la Vera y aceite de oliva ahumado.</p>
+          </div>
+        </article>
+
+        <article class="dish-card dish-card--feature reveal-up">
+          <div class="dish-card__media media" data-caption="Foto — Chuletón madurado a la brasa"></div>
+          <div class="dish-card__body">
+            <span class="dish-card__tag">Firma de la casa</span>
+            <div class="dish-card__row">
+              <h3>Chuletón madurado 45 días</h3>
+              <span class="price">32€</span>
+            </div>
+            <p>A la brasa de encina, con sal en escamas y pimientos de Padrón.</p>
+          </div>
+        </article>
+
+        <article class="dish-card reveal-up">
+          <div class="dish-card__media media" data-caption="Foto — Arroz de bogavante"></div>
+          <div class="dish-card__body">
+            <div class="dish-card__row">
+              <h3>Arroz de bogavante</h3>
+              <span class="price">42€ · 2 pax</span>
+            </div>
+            <p>Fumet de la casa, azafrán y un toque de brasa al final de cocción.</p>
+          </div>
+        </article>
+
+        <article class="dish-card reveal-up">
+          <div class="dish-card__media media" data-caption="Foto — Steak tartare trufado"></div>
+          <div class="dish-card__body">
+            <div class="dish-card__row">
+              <h3>Steak tartare trufado</h3>
+              <span class="price">19€</span>
+            </div>
+            <p>Corte a cuchillo, yema curada y virutas de trufa de temporada.</p>
+          </div>
+        </article>
+
+        <article class="dish-card reveal-up">
+          <div class="dish-card__media media" data-caption="Foto — Tarta de queso a la brasa"></div>
+          <div class="dish-card__body">
+            <div class="dish-card__row">
+              <h3>Tarta de queso a la brasa</h3>
+              <span class="price">9€</span>
+            </div>
+            <p>Curada al fuego, textura cremosa y coulis de fruta de temporada.</p>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="dishes__foot reveal-up">
+        <p>La carta completa, bodega y menú de mediodía disponibles en sala.</p>
+        <a href="#contacto" class="link-arrow" data-hover><span>Consultar disponibilidad</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ AMBIENTE ============ -->
+  <section class="ambiente" id="ambiente">
+    <div class="ambiente__pin">
+      <div class="container ambiente__grid">
+        <div class="ambiente__text">
+          <p class="eyebrow eyebrow--light reveal-up">El espacio</p>
+          <h2 class="ambiente__title reveal-up">Un lugar para quedarse</h2>
+          <p class="ambiente__desc reveal-up">
+            Piedra vista, madera cálida y una cocina de fuego abierta a la sala. Luz baja al
+            caer la tarde, mesas con distancia para hablar tranquilo y una terraza pensada
+            para los meses de calor.
+          </p>
+
+          <ul class="ambiente__list">
+            <li class="reveal-up"><span>01</span>Cocina de fuego abierta a la sala</li>
+            <li class="reveal-up"><span>02</span>Terraza cubierta todo el año</li>
+            <li class="reveal-up"><span>03</span>Sala privada para grupos y eventos</li>
+            <li class="reveal-up"><span>04</span>Barra de vinos y vermú de autor</li>
+          </ul>
+
+          <a href="#contacto" class="link-arrow link-arrow--light reveal-up" data-hover>
+            <span>Reserva tu mesa</span>
+          </a>
+        </div>
+
+        <div class="ambiente__gallery">
+          <div class="media ambiente__img ambiente__img--a" data-caption="Foto — Sala principal" data-parallax data-speed="0.15"></div>
+          <div class="media ambiente__img ambiente__img--b" data-caption="Foto — Terraza" data-parallax data-speed="0.3"></div>
+          <div class="media ambiente__img ambiente__img--c" data-caption="Foto — Cocina de fuego" data-parallax data-speed="0.08"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIOS ============ -->
+  <section class="testimonials" id="testimonios">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow reveal-up">Opiniones</p>
+        <h2 class="section-title reveal-up">Lo que dicen de nosotros</h2>
+      </div>
+    </div>
+
+    <div class="testimonials__track-wrap">
+      <div class="testimonials__track" id="testiTrack">
+
+        <article class="testi-card">
+          <div class="testi-card__stars">★★★★★</div>
+          <p class="testi-card__quote">"El chuletón es de otro nivel y el trato en sala hace que quieras volver la semana siguiente. Nuestro sitio fijo para celebraciones."</p>
+          <div class="testi-card__author">
+            <span class="testi-card__name">Marta Iglesias</span>
+            <span class="testi-card__role">Cliente habitual</span>
+          </div>
+        </article>
+
+        <article class="testi-card">
+          <div class="testi-card__stars">★★★★★</div>
+          <p class="testi-card__quote">"Ambiente cuidado hasta el último detalle, sin resultar pretencioso. El pulpo a la brasa, una obra de arte."</p>
+          <div class="testi-card__author">
+            <span class="testi-card__name">Javier Roldán</span>
+            <span class="testi-card__role">Google Reviews</span>
+          </div>
+        </article>
+
+        <article class="testi-card">
+          <div class="testi-card__stars">★★★★★</div>
+          <p class="testi-card__quote">"Celebramos un cumpleaños en la sala privada y fue perfecto: comida, servicio y una atmósfera que invita a quedarse hasta tarde."</p>
+          <div class="testi-card__author">
+            <span class="testi-card__name">Sonia Prats</span>
+            <span class="testi-card__role">Evento privado</span>
+          </div>
+        </article>
+
+        <article class="testi-card">
+          <div class="testi-card__stars">★★★★★</div>
+          <p class="testi-card__quote">"Se nota que hay oficio detrás de cada plato. La brasa marca la diferencia y el producto es de una calidad excelente."</p>
+          <div class="testi-card__author">
+            <span class="testi-card__name">David Correa</span>
+            <span class="testi-card__role">Crítica gastronómica local</span>
+          </div>
+        </article>
+
+        <article class="testi-card">
+          <div class="testi-card__stars">★★★★★</div>
+          <p class="testi-card__quote">"La terraza en verano es un planazo. Vinos bien elegidos y un servicio cercano que te hace sentir como en casa."</p>
+          <div class="testi-card__author">
+            <span class="testi-card__name">Laura Nogales</span>
+            <span class="testi-card__role">Cliente habitual</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+    <div class="testimonials__controls">
+      <button class="testi-btn" id="testiPrev" aria-label="Testimonio anterior" data-hover>←</button>
+      <button class="testi-btn" id="testiNext" aria-label="Testimonio siguiente" data-hover>→</button>
+    </div>
+  </section>
+
+  <!-- ============ CONTACTO / RESERVAS ============ -->
+  <section class="contact" id="contacto">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow reveal-up">Reservas &amp; contacto</p>
+        <h2 class="section-title reveal-up">Te esperamos en Lisardo</h2>
+      </div>
+
+      <div class="contact__grid">
+
+        <div class="contact__info reveal-up">
+          <div class="info-block">
+            <h3>Dirección</h3>
+            <p>Calle del Fuego Lento, 12<br>28004, Madrid</p>
+          </div>
+          <div class="info-block">
+            <h3>Horario</h3>
+            <p>Martes a domingo<br>13:30–16:00 · 20:30–00:00<br>Lunes cerrado</p>
+          </div>
+          <div class="info-block">
+            <h3>Contacto</h3>
+            <p><a href="tel:+34910000000" data-hover>+34 910 000 000</a><br>
+               <a href="mailto:reservas@lisardo.es" data-hover>reservas@lisardo.es</a></p>
+          </div>
+          <div class="info-block info-block--social">
+            <h3>Síguenos</h3>
+            <div class="social-links">
+              <a href="#" data-hover>Instagram</a>
+              <a href="#" data-hover>TripAdvisor</a>
+              <a href="#" data-hover>Google Maps</a>
+            </div>
+          </div>
+
+          <div class="media contact__map" data-caption="Mapa — insertar Google Maps embed">
+            <div class="contact__map-pin">
+              <span class="pin-dot"></span>
+              <span class="pin-pulse"></span>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact__form reveal-up" id="reserveForm" novalidate>
+          <div class="form-row">
+            <div class="field">
+              <label for="fName">Nombre</label>
+              <input type="text" id="fName" name="name" required autocomplete="name">
+            </div>
+            <div class="field">
+              <label for="fPhone">Teléfono</label>
+              <input type="tel" id="fPhone" name="phone" required autocomplete="tel">
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="fEmail">Email</label>
+            <input type="email" id="fEmail" name="email" required autocomplete="email">
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="fDate">Fecha</label>
+              <input type="date" id="fDate" name="date" required>
+            </div>
+            <div class="field">
+              <label for="fTime">Hora</label>
+              <input type="time" id="fTime" name="time" required>
+            </div>
+            <div class="field field--small">
+              <label for="fGuests">Personas</label>
+              <input type="number" id="fGuests" name="guests" min="1" max="20" value="2" required>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="fMsg">Petición especial (opcional)</label>
+            <textarea id="fMsg" name="message" rows="3"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--solid btn--full" data-hover data-magnetic>
+            <span class="btn__label">Confirmar reserva</span>
+            <span class="btn__success">¡Reserva enviada! Te confirmamos en breve.</span>
+          </button>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__top">
+      <a href="#top" class="brand brand--footer" data-hover><span class="brand__mark">Lisardo</span></a>
+      <a href="#top" class="back-to-top" data-hover data-magnetic aria-label="Volver arriba">↑</a>
+    </div>
+
+    <div class="site-footer__grid">
+      <div class="footer-col">
+        <h4>Navegación</h4>
+        <a href="#manifesto" data-hover>Nuestra propuesta</a>
+        <a href="#menu" data-hover>Especialidades</a>
+        <a href="#ambiente" data-hover>Ambiente</a>
+        <a href="#testimonios" data-hover>Opiniones</a>
+        <a href="#contacto" data-hover>Contacto</a>
+      </div>
+      <div class="footer-col">
+        <h4>Lisardo</h4>
+        <p>Calle del Fuego Lento, 12<br>28004, Madrid</p>
+        <p>+34 910 000 000<br>reservas@lisardo.es</p>
+      </div>
+      <div class="footer-col">
+        <h4>Newsletter</h4>
+        <p>Novedades de carta y eventos, sin spam.</p>
+        <form class="footer-form" id="newsForm">
+          <input type="email" placeholder="Tu email" required aria-label="Email para newsletter">
+          <button type="submit" aria-label="Suscribirse" data-hover>→</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="site-footer__bottom">
+      <span>© <span id="year"></span> Lisardo. Todos los derechos reservados.</span>
+      <span>Diseño &amp; desarrollo — Lisardo Studio</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/vendor/gsap.min.js"></script>
+<script src="assets/js/vendor/ScrollTrigger.min.js"></script>
+<script src="assets/js/vendor/lenis.min.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
