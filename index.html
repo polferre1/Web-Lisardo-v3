@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="es">
+<html lang="ca">
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Lisardo — Cocina de fuego en el corazón de la ciudad</title>
-<meta name="description" content="Lisardo: cocina de brasa y producto de temporada. Reserva tu mesa y vive una experiencia gastronómica cuidada al detalle." />
+<title data-i18n="meta.title">El Cafè d'en Lisardo — Bar-restaurant a Vinyoles d'Orís, Osona</title>
+<meta name="description" data-i18n-attr-content="meta.description" content="El Cafè d'en Lisardo: bar-restaurant de tota la vida a Vinyoles d'Orís (Osona). Pop a la gallega, brasa i cuina de mercat. Reserva la teva taula." />
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -41,19 +41,24 @@
       <span class="brand__mark">Lisardo</span>
     </a>
 
-    <nav class="nav-desktop" aria-label="Navegación principal">
-      <a href="#manifesto" data-hover><span>Nuestra propuesta</span></a>
-      <a href="#menu" data-hover><span>Especialidades</span></a>
-      <a href="#ambiente" data-hover><span>Ambiente</span></a>
-      <a href="#testimonios" data-hover><span>Opiniones</span></a>
-      <a href="#contacto" data-hover><span>Contacto</span></a>
+    <nav class="nav-desktop" aria-label="Navegació principal" data-i18n-attr-aria-label="nav.ariaLabel">
+      <a href="#manifesto" data-hover><span data-i18n="nav.propuesta">La casa</span></a>
+      <a href="#menu" data-hover><span data-i18n="nav.especialidades">Especialitats</span></a>
+      <a href="#ambiente" data-hover><span data-i18n="nav.ambiente">El local</span></a>
+      <a href="#testimonios" data-hover><span data-i18n="nav.opiniones">Opinions</span></a>
+      <a href="#contacto" data-hover><span data-i18n="nav.contacto">Contacte</span></a>
     </nav>
 
     <div class="site-header__actions">
+      <div class="lang-switch" role="group" aria-label="Selector d'idioma" data-i18n-attr-aria-label="langSwitch.ariaLabel">
+        <button type="button" class="lang-switch__btn is-active" data-lang="ca" data-hover>CA</button>
+        <span class="lang-switch__sep">/</span>
+        <button type="button" class="lang-switch__btn" data-lang="es" data-hover>ES</button>
+      </div>
       <a href="#contacto" class="btn btn--line" data-hover data-magnetic>
-        <span>Reservar mesa</span>
+        <span data-i18n="nav.reservar">Reserva taula</span>
       </a>
-      <button class="burger" id="burgerBtn" aria-label="Abrir menú" aria-expanded="false">
+      <button class="burger" id="burgerBtn" aria-label="Obrir menú" data-i18n-attr-aria-label="nav.burgerOpen" aria-expanded="false">
         <span></span><span></span>
       </button>
     </div>
@@ -62,16 +67,21 @@
 
 <!-- ============ MOBILE MENU ============ -->
 <div class="mobile-menu" id="mobileMenu">
-  <nav aria-label="Navegación móvil">
-    <a href="#manifesto" data-hover>Nuestra propuesta</a>
-    <a href="#menu" data-hover>Especialidades</a>
-    <a href="#ambiente" data-hover>Ambiente</a>
-    <a href="#testimonios" data-hover>Opiniones</a>
-    <a href="#contacto" data-hover>Contacto</a>
+  <nav aria-label="Navegació mòbil" data-i18n-attr-aria-label="nav.ariaLabelMobile">
+    <a href="#manifesto" data-hover data-i18n="nav.propuesta">La casa</a>
+    <a href="#menu" data-hover data-i18n="nav.especialidades">Especialitats</a>
+    <a href="#ambiente" data-hover data-i18n="nav.ambiente">El local</a>
+    <a href="#testimonios" data-hover data-i18n="nav.opiniones">Opinions</a>
+    <a href="#contacto" data-hover data-i18n="nav.contacto">Contacte</a>
   </nav>
+  <div class="mobile-menu__lang">
+    <button type="button" class="lang-switch__btn is-active" data-lang="ca" data-hover>Català</button>
+    <span class="lang-switch__sep">/</span>
+    <button type="button" class="lang-switch__btn" data-lang="es" data-hover>Castellano</button>
+  </div>
   <div class="mobile-menu__footer">
-    <p>C/ del Fuego Lento, 12 · Madrid</p>
-    <p>+34 910 000 000</p>
+    <p data-i18n="contact.address.short">Passatge de Sant Josep, 4 · Vinyoles d'Orís</p>
+    <p>+34 938 593 452</p>
   </div>
 </div>
 
@@ -79,33 +89,33 @@
 
   <!-- ============ HERO ============ -->
   <section class="hero" id="home">
-    <div class="hero__media media" data-caption="Foto hero — plato principal / sala del restaurante" data-parallax>
+    <div class="hero__media media" data-caption="Foto hero — plat principal / sala del local" data-i18n-attr-data-caption="hero.mediaCaption" data-parallax>
       <div class="hero__media-overlay"></div>
     </div>
 
     <div class="hero__grid">
-      <p class="hero__eyebrow reveal-line"><span>Cocina de brasa · Producto de temporada</span></p>
+      <p class="hero__eyebrow reveal-line"><span>El Cafè d'en Lisardo · Vinyoles d'Orís</span></p>
 
-      <h1 class="hero__title">
-        <span class="line"><span class="word">Fuego,</span></span>
-        <span class="line"><span class="word">tiempo</span> <span class="word">y</span></span>
-        <span class="line"><span class="word word--accent">buena</span> <span class="word word--accent">mesa.</span></span>
+      <h1 class="hero__title" data-i18n="hero.title">
+        <span class="line"><span class="word">Foc,</span></span>
+        <span class="line"><span class="word">temps</span> <span class="word">i</span></span>
+        <span class="line"><span class="word word--accent">bona</span> <span class="word word--accent">taula.</span></span>
       </h1>
 
       <div class="hero__foot">
-        <p class="hero__desc reveal-up">
-          En Lisardo cocinamos despacio, con brasa viva y producto de mercado. Un espacio pensado
-          para quedarse: buena comida, luz cálida y conversación sin prisa.
+        <p class="hero__desc reveal-up" data-i18n="hero.desc">
+          A Vinyoles d'Orís, un bar de poble amb l'ànima intacta: pop a la gallega, brasa i cuina
+          tradicional catalana. El lloc on tothom torna a asseure's a la mateixa taula.
         </p>
         <div class="hero__cta reveal-up">
-          <a href="#contacto" class="btn btn--solid" data-hover data-magnetic><span>Reservar mesa</span></a>
-          <a href="#menu" class="btn btn--ghost" data-hover data-magnetic><span>Ver especialidades</span></a>
+          <a href="#contacto" class="btn btn--solid" data-hover data-magnetic><span data-i18n="nav.reservar">Reserva taula</span></a>
+          <a href="#menu" class="btn btn--ghost" data-hover data-magnetic><span data-i18n="hero.ctaVer">Veure especialitats</span></a>
         </div>
       </div>
     </div>
 
     <div class="hero__scroll" aria-hidden="true">
-      <span>Descubre Lisardo</span>
+      <span data-i18n="hero.scroll">Descobreix Lisardo</span>
       <div class="hero__scroll-line"><i></i></div>
     </div>
   </section>
@@ -113,16 +123,16 @@
   <!-- ============ MARQUEE STRIP ============ -->
   <div class="marquee marquee--dark" aria-hidden="true">
     <div class="marquee__track">
-      <span>Cocina de brasa</span><span aria-hidden="true">✦</span>
-      <span>Producto de temporada</span><span aria-hidden="true">✦</span>
-      <span>Fuego vivo</span><span aria-hidden="true">✦</span>
-      <span>Barra de vinos</span><span aria-hidden="true">✦</span>
-      <span>Reservas</span><span aria-hidden="true">✦</span>
-      <span>Cocina de brasa</span><span aria-hidden="true">✦</span>
-      <span>Producto de temporada</span><span aria-hidden="true">✦</span>
-      <span>Fuego vivo</span><span aria-hidden="true">✦</span>
-      <span>Barra de vinos</span><span aria-hidden="true">✦</span>
-      <span>Reservas</span><span aria-hidden="true">✦</span>
+      <span data-i18n="marquee.1">Pop a la gallega</span><span aria-hidden="true">✦</span>
+      <span data-i18n="marquee.2">Brasa i graella</span><span aria-hidden="true">✦</span>
+      <span data-i18n="marquee.3">Cuina de mercat</span><span aria-hidden="true">✦</span>
+      <span data-i18n="marquee.4">Tapes de tota la vida</span><span aria-hidden="true">✦</span>
+      <span data-i18n="marquee.5">Vinyoles d'Orís</span><span aria-hidden="true">✦</span>
+      <span data-i18n="marquee.1">Pop a la gallega</span><span aria-hidden="true">✦</span>
+      <span data-i18n="marquee.2">Brasa i graella</span><span aria-hidden="true">✦</span>
+      <span data-i18n="marquee.3">Cuina de mercat</span><span aria-hidden="true">✦</span>
+      <span data-i18n="marquee.4">Tapes de tota la vida</span><span aria-hidden="true">✦</span>
+      <span data-i18n="marquee.5">Vinyoles d'Orís</span><span aria-hidden="true">✦</span>
     </div>
   </div>
 
@@ -130,168 +140,165 @@
   <section class="manifesto" id="manifesto">
     <div class="container">
       <div class="manifesto__head">
-        <p class="eyebrow reveal-up">La casa</p>
+        <p class="eyebrow reveal-up" data-i18n="manifesto.eyebrow">La casa</p>
         <h2 class="manifesto__title">
-          <span class="reveal-up">No servimos platos.</span>
-          <span class="reveal-up">Servimos <em>momentos</em> alrededor del fuego.</span>
+          <span class="reveal-up" data-i18n="manifesto.title1">No som una moda de temporada.</span>
+          <span class="reveal-up" data-i18n="manifesto.title2">Som el bar del <em>poble</em>, de tota la vida.</span>
         </h2>
       </div>
 
       <div class="manifesto__body">
-        <p class="manifesto__lead reveal-up">
-          Lisardo nació de una idea sencilla: recuperar la brasa como forma de cocinar y de vivir.
-          Ingredientes de mercado, cocciones lentas y una sala pensada para que el tiempo pase de otra manera.
+        <p class="manifesto__lead reveal-up" data-i18n="manifesto.lead">
+          El Cafè d'en Lisardo és una parada obligada a Vinyoles d'Orís: el pop a la gallega es fa
+          com sempre s'ha fet, la graella no s'apaga i a taula sempre hi cap algú més. Cuina
+          catalana honesta, sense presses ni postureig, al cor d'Osona.
         </p>
 
         <div class="manifesto__stats">
           <div class="stat reveal-up">
-            <span class="stat__num" data-count="12">0</span><span class="stat__suffix">+</span>
-            <span class="stat__label">Años de oficio</span>
+            <span class="stat__num" data-count="4.2" data-decimals="1">0</span><span class="stat__suffix">/5</span>
+            <span class="stat__label" data-i18n="manifesto.stat1">Valoració mitjana dels clients a Google</span>
+          </div>
+          <div class="stat reveal-up">
+            <span class="stat__num" data-count="900">0</span><span class="stat__suffix">+</span>
+            <span class="stat__label" data-i18n="manifesto.stat2">Opinions de clients a Google</span>
           </div>
           <div class="stat reveal-up">
             <span class="stat__num" data-count="100">0</span><span class="stat__suffix">%</span>
-            <span class="stat__label">Producto de temporada</span>
-          </div>
-          <div class="stat reveal-up">
-            <span class="stat__num" data-count="4">0</span>
-            <span class="stat__label">Proveedores de cercanía</span>
-          </div>
-          <div class="stat reveal-up">
-            <span class="stat__num" data-count="600">0</span><span class="stat__suffix">°</span>
-            <span class="stat__label">De brasa viva</span>
+            <span class="stat__label" data-i18n="manifesto.stat3">Cuina de mercat, cada dia</span>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ============ ESPECIALIDADES / MENU ============ -->
+  <!-- ============ ESPECIALITATS / CARTA ============ -->
   <section class="dishes" id="menu">
     <div class="container">
       <div class="section-head">
-        <p class="eyebrow reveal-up">Especialidades</p>
-        <h2 class="section-title reveal-up">Platos que definen la casa</h2>
-        <p class="section-sub reveal-up">Una selección breve — la carta cambia con el mercado y la temporada.</p>
+        <p class="eyebrow reveal-up" data-i18n="dishes.eyebrow">Especialitats</p>
+        <h2 class="section-title reveal-up" data-i18n="dishes.title">Els plats que ens defineixen</h2>
+        <p class="section-sub reveal-up" data-i18n="dishes.sub">Una selecció breu — la carta varia segons el mercat i la temporada.</p>
       </div>
 
       <div class="dishes__grid">
 
-        <article class="dish-card reveal-up">
-          <div class="dish-card__media media" data-caption="Foto — Tartar de atún rojo"></div>
-          <div class="dish-card__body">
-            <div class="dish-card__row">
-              <h3>Tartar de atún rojo</h3>
-              <span class="price">18€</span>
-            </div>
-            <p>Aguacate, sésamo negro, lima y aceite de wasabi.</p>
-          </div>
-        </article>
-
-        <article class="dish-card reveal-up">
-          <div class="dish-card__media media" data-caption="Foto — Pulpo a la brasa"></div>
-          <div class="dish-card__body">
-            <div class="dish-card__row">
-              <h3>Pulpo a la brasa</h3>
-              <span class="price">24€</span>
-            </div>
-            <p>Puré de patata violeta, pimentón de la Vera y aceite de oliva ahumado.</p>
-          </div>
-        </article>
-
         <article class="dish-card dish-card--feature reveal-up">
-          <div class="dish-card__media media" data-caption="Foto — Chuletón madurado a la brasa"></div>
+          <div class="dish-card__media media" data-caption="Foto — Pop a la gallega" data-i18n-attr-data-caption="dish.1.caption"></div>
           <div class="dish-card__body">
-            <span class="dish-card__tag">Firma de la casa</span>
+            <span class="dish-card__tag" data-i18n="dishes.featureTag">Plat estrella</span>
             <div class="dish-card__row">
-              <h3>Chuletón madurado 45 días</h3>
-              <span class="price">32€</span>
+              <h3 data-i18n="dish.1.name">Pop a la gallega</h3>
+              <span class="price" data-i18n="dish.1.price">16€</span>
             </div>
-            <p>A la brasa de encina, con sal en escamas y pimientos de Padrón.</p>
+            <p data-i18n="dish.1.desc">El plat de la casa, com sempre s'ha fet: bullit al punt, oli d'oliva verge i pebre vermell fumat.</p>
           </div>
         </article>
 
         <article class="dish-card reveal-up">
-          <div class="dish-card__media media" data-caption="Foto — Arroz de bogavante"></div>
+          <div class="dish-card__media media" data-caption="Foto — Sípia a la planxa" data-i18n-attr-data-caption="dish.2.caption"></div>
           <div class="dish-card__body">
             <div class="dish-card__row">
-              <h3>Arroz de bogavante</h3>
-              <span class="price">42€ · 2 pax</span>
+              <h3 data-i18n="dish.2.name">Sípia a la planxa</h3>
+              <span class="price" data-i18n="dish.2.price">14€</span>
             </div>
-            <p>Fumet de la casa, azafrán y un toque de brasa al final de cocción.</p>
+            <p data-i18n="dish.2.desc">A la planxa amb allioli casolà i un raig de llimona.</p>
           </div>
         </article>
 
         <article class="dish-card reveal-up">
-          <div class="dish-card__media media" data-caption="Foto — Steak tartare trufado"></div>
+          <div class="dish-card__media media" data-caption="Foto — Entrecot a la brasa" data-i18n-attr-data-caption="dish.3.caption"></div>
           <div class="dish-card__body">
             <div class="dish-card__row">
-              <h3>Steak tartare trufado</h3>
-              <span class="price">19€</span>
+              <h3 data-i18n="dish.3.name">Entrecot a la brasa</h3>
+              <span class="price" data-i18n="dish.3.price">19€</span>
             </div>
-            <p>Corte a cuchillo, yema curada y virutas de trufa de temporada.</p>
+            <p data-i18n="dish.3.desc">Vedella a la graella amb patates fregides i pebrots de Padrón.</p>
           </div>
         </article>
 
         <article class="dish-card reveal-up">
-          <div class="dish-card__media media" data-caption="Foto — Tarta de queso a la brasa"></div>
+          <div class="dish-card__media media" data-caption="Foto — Peix i marisc del dia" data-i18n-attr-data-caption="dish.4.caption"></div>
           <div class="dish-card__body">
             <div class="dish-card__row">
-              <h3>Tarta de queso a la brasa</h3>
-              <span class="price">9€</span>
+              <h3 data-i18n="dish.4.name">Peix i marisc del dia</h3>
+              <span class="price" data-i18n="dish.4.price">Segons mercat</span>
             </div>
-            <p>Curada al fuego, textura cremosa y coulis de fruta de temporada.</p>
+            <p data-i18n="dish.4.desc">Selecció segons mercat, cuinat a la planxa o al forn.</p>
+          </div>
+        </article>
+
+        <article class="dish-card reveal-up">
+          <div class="dish-card__media media" data-caption="Foto — Croquetes de la casa" data-i18n-attr-data-caption="dish.5.caption"></div>
+          <div class="dish-card__body">
+            <div class="dish-card__row">
+              <h3 data-i18n="dish.5.name">Croquetes de la casa</h3>
+              <span class="price" data-i18n="dish.5.price">9€</span>
+            </div>
+            <p data-i18n="dish.5.desc">Fetes cada dia, recepta de tota la vida.</p>
+          </div>
+        </article>
+
+        <article class="dish-card reveal-up">
+          <div class="dish-card__media media" data-caption="Foto — Amanida catalana" data-i18n-attr-data-caption="dish.6.caption"></div>
+          <div class="dish-card__body">
+            <div class="dish-card__row">
+              <h3 data-i18n="dish.6.name">Amanida catalana</h3>
+              <span class="price" data-i18n="dish.6.price">8€</span>
+            </div>
+            <p data-i18n="dish.6.desc">Verdures de temporada i escalivada casolana.</p>
           </div>
         </article>
 
       </div>
 
       <div class="dishes__foot reveal-up">
-        <p>La carta completa, bodega y menú de mediodía disponibles en sala.</p>
-        <a href="#contacto" class="link-arrow" data-hover><span>Consultar disponibilidad</span></a>
+        <p data-i18n="dishes.footText">La carta completa i el menú del migdia estan disponibles a taula.</p>
+        <a href="#contacto" class="link-arrow" data-hover><span data-i18n="dishes.footLink">Consultar disponibilitat</span></a>
       </div>
     </div>
   </section>
 
-  <!-- ============ AMBIENTE ============ -->
+  <!-- ============ EL LOCAL ============ -->
   <section class="ambiente" id="ambiente">
     <div class="ambiente__pin">
       <div class="container ambiente__grid">
         <div class="ambiente__text">
-          <p class="eyebrow eyebrow--light reveal-up">El espacio</p>
-          <h2 class="ambiente__title reveal-up">Un lugar para quedarse</h2>
-          <p class="ambiente__desc reveal-up">
-            Piedra vista, madera cálida y una cocina de fuego abierta a la sala. Luz baja al
-            caer la tarde, mesas con distancia para hablar tranquilo y una terraza pensada
-            para los meses de calor.
+          <p class="eyebrow eyebrow--light reveal-up" data-i18n="ambiente.eyebrow">El local</p>
+          <h2 class="ambiente__title reveal-up" data-i18n="ambiente.title">Un bar de poble amb ànima</h2>
+          <p class="ambiente__desc reveal-up" data-i18n="ambiente.desc">
+            A Vinyoles d'Orís, dins Les Masies de Voltregà, El Cafè d'en Lisardo és el punt de
+            trobada de sempre: la barra on es fa el vermut, la sala on dinen les colles i la
+            terrassa on s'allarguen les sobretaules.
           </p>
 
           <ul class="ambiente__list">
-            <li class="reveal-up"><span>01</span>Cocina de fuego abierta a la sala</li>
-            <li class="reveal-up"><span>02</span>Terraza cubierta todo el año</li>
-            <li class="reveal-up"><span>03</span>Sala privada para grupos y eventos</li>
-            <li class="reveal-up"><span>04</span>Barra de vinos y vermú de autor</li>
+            <li class="reveal-up"><span>01</span><span data-i18n="ambiente.list1">Terrassa a l'aire lliure</span></li>
+            <li class="reveal-up"><span>02</span><span data-i18n="ambiente.list2">Barra de tapes i vermut</span></li>
+            <li class="reveal-up"><span>03</span><span data-i18n="ambiente.list3">Graella sempre encesa</span></li>
+            <li class="reveal-up"><span>04</span><span data-i18n="ambiente.list4">Espai accessible, ideal per a grups</span></li>
           </ul>
 
           <a href="#contacto" class="link-arrow link-arrow--light reveal-up" data-hover>
-            <span>Reserva tu mesa</span>
+            <span data-i18n="ambiente.cta">Reserva la teva taula</span>
           </a>
         </div>
 
         <div class="ambiente__gallery">
-          <div class="media ambiente__img ambiente__img--a" data-caption="Foto — Sala principal" data-parallax data-speed="0.15"></div>
-          <div class="media ambiente__img ambiente__img--b" data-caption="Foto — Terraza" data-parallax data-speed="0.3"></div>
-          <div class="media ambiente__img ambiente__img--c" data-caption="Foto — Cocina de fuego" data-parallax data-speed="0.08"></div>
+          <div class="media ambiente__img ambiente__img--a" data-caption="Foto — Sala principal" data-i18n-attr-data-caption="ambiente.img1" data-parallax data-speed="0.15"></div>
+          <div class="media ambiente__img ambiente__img--b" data-caption="Foto — Terrassa" data-i18n-attr-data-caption="ambiente.img2" data-parallax data-speed="0.3"></div>
+          <div class="media ambiente__img ambiente__img--c" data-caption="Foto — Barra i graella" data-i18n-attr-data-caption="ambiente.img3" data-parallax data-speed="0.08"></div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ============ TESTIMONIOS ============ -->
+  <!-- ============ OPINIONS ============ -->
   <section class="testimonials" id="testimonios">
     <div class="container">
       <div class="section-head">
-        <p class="eyebrow reveal-up">Opiniones</p>
-        <h2 class="section-title reveal-up">Lo que dicen de nosotros</h2>
+        <p class="eyebrow reveal-up" data-i18n="testimonials.eyebrow">Opinions</p>
+        <h2 class="section-title reveal-up" data-i18n="testimonials.title">El que diuen els nostres clients</h2>
       </div>
     </div>
 
@@ -300,46 +307,46 @@
 
         <article class="testi-card">
           <div class="testi-card__stars">★★★★★</div>
-          <p class="testi-card__quote">"El chuletón es de otro nivel y el trato en sala hace que quieras volver la semana siguiente. Nuestro sitio fijo para celebraciones."</p>
+          <p class="testi-card__quote" data-i18n="testi.1.quote">"El pop a la gallega és una delícia, com el d'abans. Hi tornem cada mes."</p>
           <div class="testi-card__author">
-            <span class="testi-card__name">Marta Iglesias</span>
-            <span class="testi-card__role">Cliente habitual</span>
+            <span class="testi-card__name">Núria Bassols</span>
+            <span class="testi-card__role" data-i18n="testi.role.habitual">Clienta habitual</span>
           </div>
         </article>
 
         <article class="testi-card">
           <div class="testi-card__stars">★★★★★</div>
-          <p class="testi-card__quote">"Ambiente cuidado hasta el último detalle, sin resultar pretencioso. El pulpo a la brasa, una obra de arte."</p>
+          <p class="testi-card__quote" data-i18n="testi.2.quote">"Ambient de bar de poble de veritat, sense postureig. La sípia a la planxa, de deu."</p>
           <div class="testi-card__author">
-            <span class="testi-card__name">Javier Roldán</span>
-            <span class="testi-card__role">Google Reviews</span>
+            <span class="testi-card__name">Martí Colomer</span>
+            <span class="testi-card__role">Google</span>
           </div>
         </article>
 
         <article class="testi-card">
           <div class="testi-card__stars">★★★★★</div>
-          <p class="testi-card__quote">"Celebramos un cumpleaños en la sala privada y fue perfecto: comida, servicio y una atmósfera que invita a quedarse hasta tarde."</p>
+          <p class="testi-card__quote" data-i18n="testi.3.quote">"Vam fer un dinar de colla a la terrassa i vam sortir plens i contents. Bon tracte i bon preu."</p>
           <div class="testi-card__author">
-            <span class="testi-card__name">Sonia Prats</span>
-            <span class="testi-card__role">Evento privado</span>
+            <span class="testi-card__name">Roser Vilardell</span>
+            <span class="testi-card__role" data-i18n="testi.role.grup">Dinar de colla</span>
           </div>
         </article>
 
         <article class="testi-card">
           <div class="testi-card__stars">★★★★★</div>
-          <p class="testi-card__quote">"Se nota que hay oficio detrás de cada plato. La brasa marca la diferencia y el producto es de una calidad excelente."</p>
+          <p class="testi-card__quote" data-i18n="testi.4.quote">"Es nota que porten anys fent-ho bé: la graella, el punt del pop, tot molt honest."</p>
           <div class="testi-card__author">
-            <span class="testi-card__name">David Correa</span>
-            <span class="testi-card__role">Crítica gastronómica local</span>
+            <span class="testi-card__name">Jaume Puigdomènech</span>
+            <span class="testi-card__role" data-i18n="testi.role.habitual">Client habitual</span>
           </div>
         </article>
 
         <article class="testi-card">
           <div class="testi-card__stars">★★★★★</div>
-          <p class="testi-card__quote">"La terraza en verano es un planazo. Vinos bien elegidos y un servicio cercano que te hace sentir como en casa."</p>
+          <p class="testi-card__quote" data-i18n="testi.5.quote">"El millor pop de la comarca, i el tracte de sempre. Hi tornarem segur."</p>
           <div class="testi-card__author">
-            <span class="testi-card__name">Laura Nogales</span>
-            <span class="testi-card__role">Cliente habitual</span>
+            <span class="testi-card__name">Dolors Reixach</span>
+            <span class="testi-card__role">Google</span>
           </div>
         </article>
 
@@ -347,92 +354,92 @@
     </div>
 
     <div class="testimonials__controls">
-      <button class="testi-btn" id="testiPrev" aria-label="Testimonio anterior" data-hover>←</button>
-      <button class="testi-btn" id="testiNext" aria-label="Testimonio siguiente" data-hover>→</button>
+      <button class="testi-btn" id="testiPrev" aria-label="Opinió anterior" data-i18n-attr-aria-label="testimonials.prev" data-hover>←</button>
+      <button class="testi-btn" id="testiNext" aria-label="Opinió següent" data-i18n-attr-aria-label="testimonials.next" data-hover>→</button>
     </div>
   </section>
 
-  <!-- ============ CONTACTO / RESERVAS ============ -->
+  <!-- ============ CONTACTE / RESERVES ============ -->
   <section class="contact" id="contacto">
     <div class="container">
       <div class="section-head">
-        <p class="eyebrow reveal-up">Reservas &amp; contacto</p>
-        <h2 class="section-title reveal-up">Te esperamos en Lisardo</h2>
+        <p class="eyebrow reveal-up" data-i18n="contact.eyebrow">Reserves i contacte</p>
+        <h2 class="section-title reveal-up" data-i18n="contact.title">T'esperem al Cafè d'en Lisardo</h2>
       </div>
 
       <div class="contact__grid">
 
         <div class="contact__info reveal-up">
           <div class="info-block">
-            <h3>Dirección</h3>
-            <p>Calle del Fuego Lento, 12<br>28004, Madrid</p>
+            <h3 data-i18n="contact.address.title">Adreça</h3>
+            <p data-i18n="contact.address.text">Passatge de Sant Josep, 4<br>08508 Vinyoles d'Orís<br>Les Masies de Voltregà · Osona</p>
           </div>
           <div class="info-block">
-            <h3>Horario</h3>
-            <p>Martes a domingo<br>13:30–16:00 · 20:30–00:00<br>Lunes cerrado</p>
+            <h3 data-i18n="contact.hours.title">Horari</h3>
+            <p data-i18n="contact.hours.text">Dimarts a diumenge<br>8h–23h · Cuina: 13h–15:30h i 20h–22h<br>Dilluns tancat</p>
           </div>
           <div class="info-block">
-            <h3>Contacto</h3>
-            <p><a href="tel:+34910000000" data-hover>+34 910 000 000</a><br>
-               <a href="mailto:reservas@lisardo.es" data-hover>reservas@lisardo.es</a></p>
+            <h3 data-i18n="contact.contact.title">Contacte</h3>
+            <p><a href="tel:+34938593452" data-hover>93 859 34 52</a><br>
+               <a href="https://www.instagram.com/cafelisardo/" target="_blank" rel="noopener" data-hover>@cafelisardo</a></p>
           </div>
           <div class="info-block info-block--social">
-            <h3>Síguenos</h3>
+            <h3 data-i18n="contact.social.title">Segueix-nos</h3>
             <div class="social-links">
-              <a href="#" data-hover>Instagram</a>
-              <a href="#" data-hover>TripAdvisor</a>
-              <a href="#" data-hover>Google Maps</a>
+              <a href="https://www.instagram.com/cafelisardo/" target="_blank" rel="noopener" data-hover>Instagram</a>
+              <a href="https://www.facebook.com/p/El-caf%C3%A8-den-Lisardo-100063776972917/" target="_blank" rel="noopener" data-hover>Facebook</a>
+              <a href="https://www.google.com/maps/search/?api=1&query=El+Caf%C3%A8+d%27en+Lisardo%2C+Passatge+de+Sant+Josep+4%2C+Vinyoles+d%27Or%C3%ADs" target="_blank" rel="noopener" data-hover>Google Maps</a>
             </div>
           </div>
 
-          <div class="media contact__map" data-caption="Mapa — insertar Google Maps embed">
+          <a class="media contact__map" data-caption="Mapa — Passatge de Sant Josep, 4 · Fes clic per obrir a Google Maps" data-i18n-attr-data-caption="contact.mapCaption" href="https://www.google.com/maps/search/?api=1&query=El+Caf%C3%A8+d%27en+Lisardo%2C+Passatge+de+Sant+Josep+4%2C+Vinyoles+d%27Or%C3%ADs" target="_blank" rel="noopener" data-hover>
             <div class="contact__map-pin">
               <span class="pin-dot"></span>
               <span class="pin-pulse"></span>
             </div>
-          </div>
+          </a>
         </div>
 
         <form class="contact__form reveal-up" id="reserveForm" novalidate>
           <div class="form-row">
             <div class="field">
-              <label for="fName">Nombre</label>
+              <label for="fName" data-i18n="form.name">Nom</label>
               <input type="text" id="fName" name="name" required autocomplete="name">
             </div>
             <div class="field">
-              <label for="fPhone">Teléfono</label>
+              <label for="fPhone" data-i18n="form.phone">Telèfon</label>
               <input type="tel" id="fPhone" name="phone" required autocomplete="tel">
             </div>
           </div>
 
           <div class="field">
-            <label for="fEmail">Email</label>
+            <label for="fEmail" data-i18n="form.email">Correu electrònic</label>
             <input type="email" id="fEmail" name="email" required autocomplete="email">
           </div>
 
           <div class="form-row">
             <div class="field">
-              <label for="fDate">Fecha</label>
+              <label for="fDate" data-i18n="form.date">Data</label>
               <input type="date" id="fDate" name="date" required>
             </div>
             <div class="field">
-              <label for="fTime">Hora</label>
+              <label for="fTime" data-i18n="form.time">Hora</label>
               <input type="time" id="fTime" name="time" required>
             </div>
             <div class="field field--small">
-              <label for="fGuests">Personas</label>
+              <label for="fGuests" data-i18n="form.guests">Persones</label>
               <input type="number" id="fGuests" name="guests" min="1" max="20" value="2" required>
             </div>
           </div>
 
           <div class="field">
-            <label for="fMsg">Petición especial (opcional)</label>
+            <label for="fMsg" data-i18n="form.message">Petició especial (opcional)</label>
             <textarea id="fMsg" name="message" rows="3"></textarea>
           </div>
 
           <button type="submit" class="btn btn--solid btn--full" data-hover data-magnetic>
-            <span class="btn__label">Confirmar reserva</span>
-            <span class="btn__success">¡Reserva enviada! Te confirmamos en breve.</span>
+            <span class="btn__label" data-i18n="form.submit">Confirmar reserva</span>
+            <span class="btn__success" data-i18n="form.success">Sol·licitud enviada! Et confirmarem la reserva per telèfon en breu.</span>
           </button>
         </form>
 
@@ -447,36 +454,36 @@
   <div class="container">
     <div class="site-footer__top">
       <a href="#top" class="brand brand--footer" data-hover><span class="brand__mark">Lisardo</span></a>
-      <a href="#top" class="back-to-top" data-hover data-magnetic aria-label="Volver arriba">↑</a>
+      <a href="#top" class="back-to-top" data-hover data-magnetic aria-label="Tornar amunt" data-i18n-attr-aria-label="footer.backToTop">↑</a>
     </div>
 
     <div class="site-footer__grid">
       <div class="footer-col">
-        <h4>Navegación</h4>
-        <a href="#manifesto" data-hover>Nuestra propuesta</a>
-        <a href="#menu" data-hover>Especialidades</a>
-        <a href="#ambiente" data-hover>Ambiente</a>
-        <a href="#testimonios" data-hover>Opiniones</a>
-        <a href="#contacto" data-hover>Contacto</a>
+        <h4 data-i18n="footer.navTitle">Navegació</h4>
+        <a href="#manifesto" data-hover data-i18n="nav.propuesta">La casa</a>
+        <a href="#menu" data-hover data-i18n="nav.especialidades">Especialitats</a>
+        <a href="#ambiente" data-hover data-i18n="nav.ambiente">El local</a>
+        <a href="#testimonios" data-hover data-i18n="nav.opiniones">Opinions</a>
+        <a href="#contacto" data-hover data-i18n="nav.contacto">Contacte</a>
       </div>
       <div class="footer-col">
-        <h4>Lisardo</h4>
-        <p>Calle del Fuego Lento, 12<br>28004, Madrid</p>
-        <p>+34 910 000 000<br>reservas@lisardo.es</p>
+        <h4>El Cafè d'en Lisardo</h4>
+        <p data-i18n="contact.address.text">Passatge de Sant Josep, 4<br>08508 Vinyoles d'Orís<br>Les Masies de Voltregà · Osona</p>
+        <p>93 859 34 52<br><a href="https://www.instagram.com/cafelisardo/" target="_blank" rel="noopener" data-hover>@cafelisardo</a></p>
       </div>
       <div class="footer-col">
-        <h4>Newsletter</h4>
-        <p>Novedades de carta y eventos, sin spam.</p>
+        <h4 data-i18n="footer.newsletterTitle">Newsletter</h4>
+        <p data-i18n="footer.newsletterDesc">Novetats de carta i esdeveniments, sense spam.</p>
         <form class="footer-form" id="newsForm">
-          <input type="email" placeholder="Tu email" required aria-label="Email para newsletter">
-          <button type="submit" aria-label="Suscribirse" data-hover>→</button>
+          <input type="email" placeholder="El teu correu" data-i18n-attr-placeholder="footer.newsletterPlaceholder" required aria-label="Correu per a la newsletter" data-i18n-attr-aria-label="footer.newsletterAria">
+          <button type="submit" aria-label="Subscriure's" data-i18n-attr-aria-label="footer.newsletterSubmit" data-hover>→</button>
         </form>
       </div>
     </div>
 
     <div class="site-footer__bottom">
-      <span>© <span id="year"></span> Lisardo. Todos los derechos reservados.</span>
-      <span>Diseño &amp; desarrollo — Lisardo Studio</span>
+      <span>© <span id="year"></span> El Cafè d'en Lisardo. <span data-i18n="footer.copyRest">Tots els drets reservats.</span></span>
+      <span data-i18n="footer.location">Vinyoles d'Orís · Osona</span>
     </div>
   </div>
 </footer>
@@ -484,6 +491,7 @@
 <script src="assets/js/vendor/gsap.min.js"></script>
 <script src="assets/js/vendor/ScrollTrigger.min.js"></script>
 <script src="assets/js/vendor/lenis.min.js"></script>
+<script src="assets/js/i18n.js"></script>
 <script src="assets/js/main.js"></script>
 </body>
 </html>

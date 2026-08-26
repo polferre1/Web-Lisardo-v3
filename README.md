@@ -1,66 +1,101 @@
-# Lisardo — Web
+# El Cafè d'en Lisardo — Web
 
-Landing page premium para el restaurante **Lisardo** (cocina de brasa y producto de temporada).
-Sitio estático (HTML/CSS/JS, sin build ni dependencias de instalación) con animaciones al scroll,
-smooth scroll y micro-interacciones tipo agencia.
+Landing page per a **El Cafè d'en Lisardo**, bar-restaurant a Vinyoles d'Orís (Les Masies de
+Voltregà, Osona). Lloc estàtic (HTML/CSS/JS, sense build) amb animacions en scroll, smooth
+scroll, selector d'idioma català/castellà i micro-interaccions d'agència.
 
-## Cómo verlo en local
+## Com veure-ho en local
 
-No requiere instalación. Basta con servir la carpeta como estático, por ejemplo:
+No cal instal·lar res. N'hi ha prou amb servir la carpeta com a estàtica:
 
 ```bash
 python3 -m http.server 8080
-# abrir http://localhost:8080
+# obrir http://localhost:8080
 ```
-
-(Abrir `index.html` con doble clic también funciona, pero servirlo por HTTP evita
-restricciones del navegador con rutas relativas.)
 
 ## Estructura
 
 ```
-index.html                  → toda la página (una sola landing, secciones ancladas)
-assets/css/style.css        → estilos, paleta de color y layout
-assets/js/main.js           → animaciones (GSAP/ScrollTrigger), menú, formulario, cursor…
-assets/js/vendor/           → GSAP, ScrollTrigger y Lenis (smooth scroll) copiados en local,
-                               sin depender de ningún CDN externo
+index.html                  → tota la pàgina (contingut base en català)
+assets/css/style.css        → estils, paleta de color i layout
+assets/js/main.js           → animacions (GSAP/ScrollTrigger), menú, formulari, cursor…
+assets/js/i18n.js           → traducció al castellà i selector d'idioma (veure més avall)
+assets/js/vendor/           → GSAP, ScrollTrigger i Lenis (smooth scroll) en local,
+                               sense dependre de cap CDN extern
 ```
 
-## Placeholders de imagen — cómo sustituirlos
+## Idioma (CA base / ES commutable)
 
-Todas las fotos están marcadas con bloques `<div class="media" data-caption="...">`
-(fondo beige a rayas + icono de cámara + etiqueta con la foto que falta). Para poner
-una foto real, sustituye ese `div` por una imagen, por ejemplo:
+El català és l'idioma **base**: tot el text viu directament a `index.html` en català. El
+botó "CA / ES" de la capçalera (i el del menú mòbil) crida `assets/js/i18n.js`, que:
+
+1. En carregar la pàgina, desa una còpia de cada text marcat amb `data-i18n="clau"`.
+2. En clicar "ES", substitueix aquests textos pel diccionari en castellà definit a
+   `assets/js/i18n.js` (objecte `ES`).
+3. En tornar a "CA", restaura el text original (no cal duplicar el català enlloc).
+
+**Per afegir o canviar un text:**
+- Si és un text nou en català, edita `index.html` i afegeix-hi `data-i18n="una.clau"`.
+- Afegeix la traducció corresponent a l'objecte `ES` d'`assets/js/i18n.js` amb la mateixa clau.
+- Per a atributs (placeholder, aria-label, content, data-caption) fes servir
+  `data-i18n-attr-<nom-atribut>="clau"` en comptes de `data-i18n`.
+
+La preferència d'idioma de cada visitant es desa a `localStorage`, però qualsevol visitant
+nou sempre veu primer el català.
+
+## Placeholders d'imatge — com substituir-los
+
+Totes les fotos estan marcades amb blocs `<div class="media" data-caption="...">` (fons
+beix ratllat + icona de càmera + etiqueta amb la foto que falta). Per posar-hi una foto
+real, substitueix aquest `div` per una imatge:
 
 ```html
-<!-- Antes -->
-<div class="dish-card__media media" data-caption="Foto — Tartar de atún rojo"></div>
+<!-- Abans -->
+<div class="dish-card__media media" data-caption="Foto — Pop a la gallega"></div>
 
-<!-- Después -->
+<!-- Després -->
 <div class="dish-card__media">
-  <img src="assets/img/tartar-atun.jpg" alt="Tartar de atún rojo" loading="lazy">
+  <img src="assets/img/pop-gallega.jpg" alt="Pop a la gallega" loading="lazy">
 </div>
 ```
 
-Puntos donde hay placeholders:
-- Hero (`.hero__media`) — imagen de fondo a pantalla completa.
-- 6 tarjetas de especialidades (`#menu`).
-- 3 fotos de la galería de ambiente (`#ambiente`).
-- Mapa de contacto (`.contact__map`) — sustituir por un `<iframe>` de Google Maps con la
-  dirección real.
+Punts amb placeholder:
+- Hero (`.hero__media`) — imatge de fons a pantalla completa.
+- 6 targetes d'especialitats (`#menu`).
+- 3 fotos de la galeria del local (`#ambiente`).
+- Mapa de contacte (`.contact__map`) — de moment és un enllaç a la cerca de Google Maps;
+  es pot substituir per un `<iframe>` incrustat amb la ubicació exacta.
 
-## Contenido a revisar antes de publicar
+## Dades reals utilitzades — verificar abans de publicar
 
-- Dirección, teléfono, email y horario (sección `#contacto` y pie de página) son de ejemplo.
-- Los testimonios de `#testimonios` son inventados — sustituir por opiniones reales.
-- El formulario de reserva es una simulación front-end (muestra un mensaje de confirmación
-  pero no envía datos a ningún sitio). Hay que conectarlo a un backend, a un servicio de
-  reservas (ej. Covermanager, TheFork) o a un endpoint de email.
+S'ha buscat informació pública del local per fer la web fidel al negoci real. Dades
+confirmades i font:
+- Nom, adreça (Passatge de Sant Josep, 4, Vinyoles d'Orís) i tipus de local.
+- Plat estrella: pop a la gallega (el més esmentat a les ressenyes).
+- Valoració mitjana ~4,2/5 i ~900 opinions a Google.
+- Instagram real: [@cafelisardo](https://www.instagram.com/cafelisardo/)
+- Facebook real: "El cafè d'en Lisardo"
 
-## Notas técnicas
+Dades **orientatives, pendents de confirmar amb el local** abans de publicar:
+- Telèfon (93 859 34 52 — s'ha trobat també un altre número associat en algun directori;
+  cal confirmar quin és l'actiu).
+- Horari (s'ha posat un horari típic d'un bar-restaurant de poble; no s'ha trobat
+  publicat enlloc, cal substituir-lo pel real).
+- Preus dels plats (orientatius, cal ajustar-los a la carta real).
 
-- Tipografías: Fraunces (titulares) + Manrope (texto), vía Google Fonts.
-- Paleta beige/crema con acentos en marrón oscuro para dar profundidad y contraste.
-- Animaciones respetan `prefers-reduced-motion`.
-- Sin frameworks ni paso de build: se puede desplegar tal cual en cualquier hosting
-  estático (Netlify, Vercel, GitHub Pages, un hosting tradicional, etc.).
+## Contingut a revisar abans de publicar
+
+- Els testimonis de `#testimonios` són versemblants (basats en els temes reals de les
+  ressenyes trobades) però **inventats** — cal substituir-los per opinions reals quan es
+  vulgui.
+- El formulari de reserva és una simulació front-end (mostra un missatge de confirmació
+  però no envia dades enlloc). Cal connectar-lo a un backend, a un servei de reserves o a
+  un endpoint de correu.
+
+## Notes tècniques
+
+- Tipografies: Fraunces (titulars) + Manrope (text), via Google Fonts.
+- Paleta beix/crema amb accents en marró fosc per donar profunditat i contrast.
+- Les animacions respecten `prefers-reduced-motion`.
+- Sense frameworks ni pas de build: es pot desplegar tal qual en qualsevol hosting
+  estàtic (Netlify, Vercel, GitHub Pages, un hosting tradicional, etc.).

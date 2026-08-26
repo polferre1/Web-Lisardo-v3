@@ -162,12 +162,13 @@
     /* Stat counters */
     gsap.utils.toArray(".stat__num").forEach((el) => {
       const target = parseFloat(el.dataset.count);
+      const decimals = parseInt(el.dataset.decimals || "0", 10);
       const obj = { val: 0 };
       ScrollTrigger.create({
         trigger: el, start: "top 90%", once: true,
         onEnter: () => gsap.to(obj, {
           val: target, duration: 1.6, ease: "power2.out",
-          onUpdate: () => (el.textContent = Math.round(obj.val)),
+          onUpdate: () => (el.textContent = obj.val.toFixed(decimals)),
         }),
       });
     });

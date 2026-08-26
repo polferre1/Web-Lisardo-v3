@@ -177,6 +177,29 @@ em { font-style: italic; color: var(--gold); }
 
 .site-header__actions { display: flex; align-items: center; gap: 18px; }
 
+/* =============== LANGUAGE SWITCH =============== */
+.lang-switch {
+  display: flex; align-items: center; gap: 6px;
+  font-size: .82rem; letter-spacing: .04em; font-weight: 600;
+}
+.lang-switch__sep { color: rgba(245,238,222,.35); }
+.lang-switch__btn {
+  color: rgba(245,238,222,.55); padding: 4px 2px; transition: color .3s;
+}
+.lang-switch__btn:hover { color: var(--cream-0); }
+.lang-switch__btn.is-active { color: var(--gold-soft); }
+
+.mobile-menu__lang {
+  display: flex; align-items: center; gap: 10px; margin-top: 32px;
+  font-size: .95rem; font-weight: 600;
+}
+.mobile-menu__lang .lang-switch__btn { color: rgba(245,238,222,.5); }
+.mobile-menu__lang .lang-switch__btn.is-active { color: var(--gold-soft); }
+
+@media (max-width: 900px) {
+  .site-header__actions .lang-switch { display: none; }
+}
+
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 8px;
   padding: 13px 26px; border-radius: 100px; font-size: .88rem; letter-spacing: .02em; font-weight: 600;
@@ -370,7 +393,7 @@ body.menu-open { overflow: hidden; }
   font-size: .98rem; color: var(--beige-1);
 }
 .ambiente__list li:last-child { border-bottom: 1px solid rgba(245,238,222,.12); }
-.ambiente__list li span { font-family: var(--font-serif); font-style: italic; color: var(--gold-soft); font-size: 1.1rem; }
+.ambiente__list li > span:first-child { font-family: var(--font-serif); font-style: italic; color: var(--gold-soft); font-size: 1.1rem; }
 .ambiente__list + .link-arrow, .ambiente__desc + .ambiente__list ~ .link-arrow { margin-top: 34px; }
 .ambiente__text .link-arrow { margin-top: 34px; }
 
@@ -436,7 +459,9 @@ body.menu-open { overflow: hidden; }
 .contact__map {
   margin-top: 28px; aspect-ratio: 16/11; border-radius: 8px;
   display: flex; align-items: center; justify-content: center;
+  transition: transform .5s var(--ease);
 }
+.contact__map:hover { transform: translateY(-3px); }
 .contact__map::before { display: none; }
 .contact__map-pin { position: relative; width: 20px; height: 20px; }
 .pin-dot { position: absolute; inset: 6px; background: var(--ink-800); border-radius: 50%; }
